@@ -49,11 +49,13 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\Scripts\WallSpawner.cs" />
-    <Compile Include="Assets\Scripts\PlayerVisual.cs" />
-    <Compile Include="Assets\Scripts\PlayerCamera.cs" />
-    <Compile Include="Assets\Scripts\NinjaController.cs" />
-    <Compile Include="Assets\Scripts\ParallaxLayer.cs" />
+    <Compile Include="Assets\Scripts\mechanics\PlayerVisual.cs" />
+    <Compile Include="Assets\Scripts\mechanics\PlayerCamera.cs" />
+    <Compile Include="Assets\Scripts\Environment\WallSpawner.cs" />
+    <Compile Include="Assets\Scripts\mechanics\ParallaxLayer.cs" />
+    <Compile Include="Assets\Scripts\BrickFaller.cs" />
+    <Compile Include="Assets\Scripts\mechanics\NinjaController.cs" />
+    <Compile Include="Assets\Scripts\FallingHazardSpawner.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
